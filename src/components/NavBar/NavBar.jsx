@@ -7,7 +7,7 @@ export default function Navbar() {
 
       <div className="navbar-inner">
         <a href="#home" className="navbar-brand">
-        <img className='navbar-icon' src="/faviconMT.png"></img>
+        <img className='navbar-icon' src={`${import.meta.env.BASE_URL}faviconMT.png`}></img>
 
           TimeMinder
         </a>
