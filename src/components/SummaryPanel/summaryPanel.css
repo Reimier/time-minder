@@ -1,0 +1,153 @@
+.summary-panel {
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.hero-card {
+  width: 356px;
+  padding: 28px 24px 36px 26px;
+  border-bottom-right-radius: 24px;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(251, 198, 229, 0.85), transparent 55%),
+    radial-gradient(circle at 15% 65%, rgba(169, 219, 250, 0.85), transparent 55%),
+    linear-gradient(145deg, #d4ecfc, #f5d5ec, #d8eefc);
+}
+
+.hero-greeting {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.hero-icon {
+  font-size: 28px;
+  color: #4b237a;
+  margin-top: 2px;
+}
+
+.hero-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.hero-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-percent {
+  font-size: 74px;
+  font-weight: 800;
+  color: #4b237a;
+  line-height: 1;
+  display: flex;
+  align-items: flex-start;
+}
+
+.hero-percent span {
+  font-size: 36px;
+  margin-top: 6px;
+  margin-left: 2px;
+}
+
+.completed-card {
+  position: relative;
+  right: -52px;
+  width: 204px;
+  padding: 18px 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.completed-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.completed-count {
+  font-size: 34px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #f8b44c;
+  border-radius: 999px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 24px 12px 24px 24px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.stats-grid :hover{
+  transition: transform 0.2s ease-in-out;
+  transform: scale(1.05);
+}
+
+.stat-card {
+  height: 120px;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  transition: transform 0.2s ease-in-out;
+}
+
+.stat-card span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stat-card strong {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-card :hover{
+  transition: transform 0.2s ease-in-out;
+  transform: scale(1.05);
+}
+
+.stat-pink {
+  background-color: #ff4f87;
+}
+
+.stat-purple {
+  background-color: #4b237a;
+}
+
+.stat-amber {
+  background-color: #ffc054;
+}
+
+.stat-empty {
+  background-color: rgb(165, 165, 165);
+}
