@@ -2,6 +2,9 @@ import './summaryPanel.css';
 
 export default function SummaryPanel({ tasks = [] }) {
   const totalTasks = tasks.length;
+  const completedCount = tasks.filter((task) => Boolean(task.completed)).length;
+  const completionPercent =
+    totalTasks > 0 ? Math.round((completedCount / totalTasks) * 100) : 0;
   return (
     <aside className="summary-panel">
       <div className="hero-card">
@@ -14,12 +17,12 @@ export default function SummaryPanel({ tasks = [] }) {
 
         <div className="hero-bottom">
           <div className="hero-percent">
-            82<span>%</span>
+            {completionPercent}<span>%</span>
           </div>
 
           <div className="completed-card">
             <span className="completed-label">TASK COMPLETED</span>
-            <strong className="completed-count">8/10</strong>
+            <strong className="completed-count">{completedCount}/{totalTasks}</strong>
             <div className="progress-bar">
               <div className="progress-fill" style={{ width: '82%' }}></div>
             </div>
