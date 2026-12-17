@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import SummaryPanel from '../SummaryPanel/SummaryPanel';
 import TodaysTasks from '../TodaysTasks/TodaysTasks';
 import CreateTaskForm from '../CreateTaskForm/CreateTaskForm';
-import { createTask, deleteTask, subscribeToTasks, toggleTaskCompleted } from '../../services/tasksDb';
+import { createTask, deleteTask, subscribeToTasks, updateTask, toggleTaskCompleted } from '../../services/tasksDb';
 import './overview.css';
 
 export default function Overview() {
@@ -40,6 +40,14 @@ export default function Overview() {
   const addTask = async (taskData) => {
     await createTask(taskData);
   };
+  
+  const handleUpdateTask = async (id, updatedData) => {
+  try {
+    await updateTask(id, updatedData);
+  } catch {
+    setError('Could not update task.');
+  }
+};
 
   const handleDeleteTask = async (id) => {
     try {
@@ -57,6 +65,7 @@ export default function Overview() {
         loading={loading}
         error={error}
         onToggleTask={toggleTask}
+        onUpdateTask={handleUpdateTask}
         onDeleteTask={handleDeleteTask}
       />
       <CreateTaskForm onCreateTask={addTask} />

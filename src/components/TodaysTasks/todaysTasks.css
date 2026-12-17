@@ -143,6 +143,7 @@ background-color: #fee2e2;
 
 .modal-btn {
   padding: 9px 16px;
+  margin-top: 10px;
   border-radius: 8px;
   font-size: 0.9rem;
   font-weight: 600;
@@ -158,4 +159,15 @@ background-color: #fee2e2;
 .modal-confirm {
   background: #dc2626;
   color: #ffffff;
+}
+
+.modal-confirm-edit {
+  background: #4B237A;
+  color: #ffffff;
+}
+
+.field label{
+
+  display: flex;
+  justify-content: baseline;
 }

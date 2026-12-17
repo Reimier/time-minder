@@ -55,8 +55,8 @@ export async function toggleTaskCompleted(taskId, currentCompleted) {
 }
 
 export async function updateTask(id, updatedFields) {
-  const taskRef = doc(db, 'tasks', id); // adjust collection name if different
-  await updateDoc(taskRef, updatedFields);
+  if (!id) return;
+  await update(ref(db, `tasks/${id}`), updatedFields);
 }
 
 export async function deleteTask(id) {
