@@ -24,7 +24,7 @@ export default function SummaryPanel({ tasks = [] }) {
             <span className="completed-label">TASK COMPLETED</span>
             <strong className="completed-count">{completedCount}/{totalTasks}</strong>
             <div className="progress-bar">
-              <div className="progress-fill" style={{ width: '82%' }}></div>
+              <div className="progress-fill" style={{ width: `${completionPercent}%` }}></div>
             </div>
           </div>
         </div>

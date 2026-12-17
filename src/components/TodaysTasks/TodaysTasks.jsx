@@ -32,14 +32,22 @@ export default function TodaysTasks({ tasks, loading, error, onToggleTask, onDel
               />
               <span className="task-text">{task.title}</span>
             </label>
+            <div>
+            <button
+              type="button"
+              className="edit-btn"
+              onClick={() => setPendingDelete({ id: task.id, title: task.title })}
+            >
+              <i class="fa-solid fa-pen-to-square"></i>
+            </button>
             <button
               type="button"
               className="delete-btn"
               onClick={() => setPendingDelete({ id: task.id, title: task.title })}
-              aria-label={`Delete ${task.title}`}
             >
               <i className="fa-solid fa-trash"></i>
             </button>
+            </div>
           </li>
         ))}
       </ul>
